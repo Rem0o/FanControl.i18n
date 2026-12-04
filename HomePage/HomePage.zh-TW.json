@@ -1,4 +1,4 @@
-{
+﻿{
   "About": "關於",
   "AddCustomSensor": "新增“{0}”自訂感測器",
   "AddFanCurve": "新增“{0}”風扇曲線",
@@ -18,7 +18,6 @@
   "Fahrenheit": "華氏溫度",
   "Help": "幫助",
   "HideCalibration": "隱藏校準標籤",
-  "HideSpeeds": "隱藏風扇轉速卡",
   "Home": "首頁",
   "IdentifyFans": "識別風扇...",
   "ImportFromConfig": "從配置匯入...",
@@ -31,7 +30,6 @@
   "Settings": "設定",
   "Setup": "設定",
   "ShowHiddenCards": "顯示隱藏卡",
-  "Speeds": "轉速",
   "TemperatureUnitQuestion": "若要變更溫度單位，您的配置將會儲存，且應用程式視窗將會重置。您要繼續嗎？",
   "Theme": "主題",
   "TrayIcons": "系統匣圖示",

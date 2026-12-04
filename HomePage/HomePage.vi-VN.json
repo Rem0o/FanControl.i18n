@@ -1,4 +1,4 @@
-{
+﻿{
   "About": "Giới thiệu",
   "AddCustomSensor": "Thêm cảm biến tùy chỉnh \"{0}\"",
   "AddFanCurve": "Thêm đường cong quạt \"{0}\"",
@@ -18,7 +18,6 @@
   "Fahrenheit": "Fahrenheit",
   "Help": "Trợ giúp",
   "HideCalibration": "Ẩn nhãn hiệu chỉnh",
-  "HideSpeeds": "Ẩn thẻ tốc độ quạt",
   "Home": "Trang chủ",
   "IdentifyFans": "Xác định quạt...",
   "ImportFromConfig": "Nhập từ cấu hình...",
@@ -31,7 +30,6 @@
   "Settings": "Cài đặt",
   "Setup": "Thiết lập",
   "ShowHiddenCards": "Hiện các thẻ bị ẩn",
-  "Speeds": "Tốc độ",
   "TemperatureUnitQuestion": "Để áp dụng thay đổi đơn vị nhiệt độ, cấu hình của bạn sẽ được lưu và cửa sổ ứng dụng sẽ được khởi động lại. Bạn có muốn tiếp tục không?",
   "Theme": "Giao diện",
   "TrayIcons": "Biểu tượng\nkhay",
