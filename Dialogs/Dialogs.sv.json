@@ -49,7 +49,7 @@
   "PawnIoUpdate": "En ny version av kärndrivrutinen PawnIO krävs för att köra Fan Control. Vänligen tryck på knappen nedan för att installera version {0}.",
   "PaypalDialogPart1": "Ett meddelande från utvecklaren av Fan Control",
   "PaypalDialogPart2": "Tjena! Rémi här.",
-  "PaypalDialogPart3a": "Du har {0} aktiva fläktstyrningar{1}{2}. Fantastiskt! 🚀🙌",
+  "PaypalDialogPart3a": "Fan Control hanterar för närvarande {0} fläktstyrningar{1}{2}. Fantastiskt! 🚀🙌",
   "PaypalDialogPart3b": " med {0} kurvor",
   "PaypalDialogPart3c": " och {0} temperaturkällor",
   "PaypalDialogPart3d": "Du har ännu inte skapat någon fläktkurva. Kom igång genom att trycka på den stora \"+\"-knappen nere i högra hörnet! 🚀🙌",

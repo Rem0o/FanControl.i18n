@@ -49,7 +49,7 @@
   "PawnIoUpdate": "En ny version af PawnIO-kernedriveren er påkrævet, for at FanControl kan køre. Klik venligst på knappen nedenfor for at installere følgende version: {0}",
   "PaypalDialogPart1": "Besked fra udvikleren af Fan Control",
   "PaypalDialogPart2": "Hej! Rémi her.",
-  "PaypalDialogPart3a": "Du har {0} aktive blæserstyringer{1}{2}. Det er fantastisk! 🚀🙌",
+  "PaypalDialogPart3a": "Fan Control styrer i øjeblikket {0} blæserstyringer{1}{2}. Det er fantastisk! 🚀🙌",
   "PaypalDialogPart3b": " med {0} kurver",
   "PaypalDialogPart3c": " og {0} temperaturkilder",
   "PaypalDialogPart3d": "Du har endnu ikke oprettet en blæserkurve, klik på den store + knap i nederste højre hjørne for at komme i gang! 🚀🙌",

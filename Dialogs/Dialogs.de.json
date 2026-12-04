@@ -49,7 +49,7 @@
   "PawnIoUpdate": "A new version of the PawnIO kernel driver is required for FanControl to run. Please click the button below to install the following version: {0}",
   "PaypalDialogPart1": "Nachricht vom Entwickler von Fan Control",
   "PaypalDialogPart2": "Hey! Hier ist Rémi.",
-  "PaypalDialogPart3a": "Du hast {0} aktive Lüftersteuerung(en){1}{2}. Das ist großartig! 🚀🙌",
+  "PaypalDialogPart3a": "Fan Control verwaltet derzeit {0} Lüftersteuerung(en){1}{2}. Das ist großartig! 🚀🙌",
   "PaypalDialogPart3b": " mit {0} Kurve(n)",
   "PaypalDialogPart3c": " und {0} Temperaturquelle(n)",
   "PaypalDialogPart3d": "Du hast noch keine Lüfterkurve erstellt, klicke auf den großen „+“-Button unten rechts, um loszulegen! 🚀🙌",

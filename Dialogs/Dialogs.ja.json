@@ -49,7 +49,7 @@
   "PawnIoUpdate": "Fan Control を動作させるには、新しいバージョンの PawnIO カーネルドライバーが必要です。以下のバージョンをインストールするには、下のボタンをクリックしてください: {0}",
   "PaypalDialogPart1": "Fan Control 開発者からのメッセージ",
   "PaypalDialogPart2": "こんにちは！開発者の Rémi です。",
-  "PaypalDialogPart3a": "{0} 個のファン制御が有効で{1}{2}を使用しています。素晴らしい！ 🚀🙌",
+  "PaypalDialogPart3a": "Fan Control は現在 {0} 個のファン制御を管理し{1}{2}を使用しています。素晴らしい！ 🚀🙌",
   "PaypalDialogPart3b": "、{0} 個のカーブ",
   "PaypalDialogPart3c": "と {0} 個の温度ソース",
   "PaypalDialogPart3d": "まだファンカーブが作成されていません。右下の大きな「+」ボタンをクリックして作成を始めましょう！🚀🙌",

@@ -49,7 +49,7 @@
   "PawnIoUpdate": "A new version of the PawnIO kernel driver is required for FanControl to run. Please click the button below to install the following version: {0}",
   "PaypalDialogPart1": "Fan Control 開發者的訊息",
   "PaypalDialogPart2": "嗨！我是 Rémi。",
-  "PaypalDialogPart3a": "您啟用了 {0} 個風扇控制{1}{2}。太棒了！🚀🙌",
+  "PaypalDialogPart3a": "Fan Control 目前正在管理 {0} 個風扇控制{1}{2}。太棒了！🚀🙌",
   "PaypalDialogPart3b": "，使用了 {0} 條曲線",
   "PaypalDialogPart3c": "和 {0} 個溫度來源",
   "PaypalDialogPart3d": "您還沒有建立任何風扇曲線，請點擊右下角的 + 符號按鈕來開始！🚀🙌",

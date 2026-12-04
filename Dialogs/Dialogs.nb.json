@@ -49,7 +49,7 @@
   "PawnIoUpdate": "En ny versjon av PawnIO-kerneldriveren kreves for at Fan Control skal kjøre. Vennligst klikk på knappen under for å installere den følgende versjonen: {0}",
   "PaypalDialogPart1": "Melding fra utvikleren av Fan Control",
   "PaypalDialogPart2": "Heisann! Rémi her.",
-  "PaypalDialogPart3a": "Du har {0} aktive viftestyringer{1}{2}. Fantastisk! 🚀🙌",
+  "PaypalDialogPart3a": "Fan Control administrerer nå {0} viftestyringer{1}{2}. Fantastisk! 🚀🙌",
   "PaypalDialogPart3b": " med {0} kurver",
   "PaypalDialogPart3c": " og {0} temperaturkilder",
   "PaypalDialogPart3d": "Du har ikke opprettet noen viftekurver ennå, klikk på den store +-knappen i det nedre høyre hjørnet for å komme i gang! 🚀🙌",
