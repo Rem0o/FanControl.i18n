@@ -1,8 +1,8 @@
 {
-  "CurrentVersionUpToDate": "現在のバージョン({0})は最新です！",
+  "CurrentVersionUpToDate": "現在のバージョン（{0}）は最新です！",
   "DisableUpdatePopupStartup": "起動時にこのポップアップを表示しない",
   "DownloadingUpdater": "アップデーターをダウンロード中...",
-  "NewVersion": "新しいバージョンが利用可能です：{0}(現在：{1})",
+  "NewVersion": "新しいバージョンが利用可能です：{0}（現在：{1}）",
   "UpdateAvailable": "更新が利用可能です",
   "UpdateText": "更新",
   "VersionInfoError": "サーバーからバージョン情報を取得できませんでした。"

@@ -16,7 +16,7 @@
   "PluginSensors": "プラグインセンサー",
   "SecondUnit": "秒",
   "SelectSensorNickname": "ニックネームを付けるセンサーを選択",
-  "SensorNickname": "センサーのニックネーム(編集可能)",
+  "SensorNickname": "センサーのニックネーム（編集可能）",
   "Sensors": "センサー",
   "ServiceConfigurationAdminRequired": "Fan Controlサービスの起動設定ができませんでした。Fan Controlが管理者権限で実行されているか確認してください。",
   "StartMinimized": "タスクトレイに最小化して起動",
