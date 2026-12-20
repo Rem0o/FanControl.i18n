@@ -1,12 +1,12 @@
-﻿{
+{
   "Credit": "クレジット",
   "Documentation": "ドキュメント",
   "Donate": "寄付",
   "Email": "メール",
   "EULALicenses": "EULA/ライセンス",
-  "OfficialWebsite": "公式 Web サイト",
+  "OfficialWebsite": "公式Webサイト",
   "PayPal": "PayPal",
   "Sponsor": "支援",
   "Stripe": "Stripe",
-  "VersionStringFormat": "バージョン: {0}"
+  "VersionStringFormat": "バージョン：{0}"
 }
