@@ -1,11 +1,11 @@
-﻿{
+{
   "About": "情報",
   "AddCustomSensor": "「{0}」のカスタムセンサーを追加",
   "AddFanCurve": "「{0}」のファンカーブを追加",
   "AssistedSetup": "セットアップアシスト...",
   "AssistedSetupSteps": "セットアップアシストの手順",
-  "CalibrateControls": "ペアされているコントロールを自動でキャリブレーション...",
-  "CardCountHint": "表示: {0}、非表示: {1}。クリックして非表示のカードの表示・非表示を切り替えます。",
+  "CalibrateControls": "ペア済みのコントロールを自動キャリブレーション...",
+  "CardCountHint": "表示：{0}、非表示：{1}。クリックして非表示のカードの表示/非表示を切り替えます。",
   "CheckForUpdate": "更新を確認...",
   "ColumnsMode": "カラムモード",
   "Controls": "コントロール",
@@ -23,15 +23,15 @@
   "ImportFromConfig": "構成からインポート...",
   "LoadConfig": "構成を読み込む...",
   "OpenLog": "エラーログを開く",
-  "PairControls": "コントロールと回転速度センサーを自動でペア...",
+  "PairControls": "コントロールと回転速度センサーを自動ペアリング...",
   "RefreshSensors": "センサーの検出を更新",
   "SaveConfig": "構成を保存",
   "SaveConfigAs": "名前を付けて構成を保存...",
   "Settings": "設定",
   "Setup": "セットアップ",
   "ShowHiddenCards": "非表示のカードを表示",
-  "TemperatureUnitQuestion": "温度単位の変更を適用するには、現在の構成を保存後にアプリを再読み込みします。続行しますか？",
+  "TemperatureUnitQuestion": "温度単位の変更を適用するには、構成を保存してアプリウィンドウをリセットします。続行しますか？",
   "Theme": "テーマ",
   "TrayIcons": "トレイ\r\nアイコン",
-  "ViewOptions": "オプションを表示"
+  "ViewOptions": "表示オプション"
 }
