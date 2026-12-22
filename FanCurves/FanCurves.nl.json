@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptief",
+  "AdaptiveDescription": "Adaptief gebruikt een lineaire ventilatorcurve en past de aangeleerde topsnelheid geleidelijk aan op basis van de temperatuur.\n\n• Starttemp.: De temperatuur waarbij de onderliggende curve de minimumsnelheid bereikt.\n• Doeltemp.: De temperatuur waarbij de onderliggende curve de aangeleerde topsnelheid bereikt.\n• Min. snelheid: De laagste snelheid die de curve kan aanvragen.\n• Max. snelheid: De hoogste snelheid die de curve kan aanvragen.\n\nIn de bovenste helft van het temperatuurbereik, onder de stabiele zone, verlaagt een stabiele temperatuur geleidelijk de aangeleerde snelheid; een stijgende trend verhoogt deze. Dicht bij de doeltemperatuur bepaalt hysterese een stabiele zone waarin een constante temperatuur het ventilatorcommando vasthoudt, terwijl een stijgende of dalende trend dit geleidelijk aanpast. De zone is beperkt tot de bovenste helft en maximaal 5°C boven de doeltemperatuur. Boven deze zone leert de curve sneller omhoog. Bij 5°C boven de doeltemperatuur vraagt de curve na de stijgende reactietijd om maximale snelheid, met een maximum van 5 seconden.\n\nHysterese en de stabiele zone kunnen het daadwerkelijke commando laten afwijken van de onderliggende curve. De aangeleerde snelheid blijft behouden onder het middelpunt, maar wordt teruggezet naar het maximum wanneer Fan Control opnieuw wordt gestart, de temperatuurbron niet beschikbaar is of de bron of snelheidsmodus verandert. Adaptief meet de werklast niet en de doeltemperatuur is niet gegarandeerd: de koeling kan zelfs op maximale snelheid onvoldoende zijn.",
+  "AdaptiveLearnedSpeed": "Aangeleerde doelsnelheid",
+  "AdaptiveLearnedSpeedShort": "aangeleerd max.",
+  "AdaptiveStartTemperature": "Starttemp.",
+  "AdaptiveTargetTemperature": "Doeltemp.",
   "Auto": "Auto",
   "AutoDescription": "De automatische ventilatorcurve past zich automatisch aan de gegeven belastingtemperatuur aan.",
   "CantBeAddedToMix": "\"{0}\" kan niet aan de mix worden toegevoegd.",

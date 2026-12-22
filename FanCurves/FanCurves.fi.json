@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Mukautuva",
+  "AdaptiveDescription": "Mukautuva k?ytt?? lineaarista tuuletink?yr?? ja s??t?? oppimaansa enimm?isnopeutta hitaasti l?mp?tilan perusteella.\n\n? Aloitusl?mp?tila: L?mp?tila, jossa pohjana oleva k?yr? saavuttaa v?himm?isnopeuden.\n? Tavoitel?mp?tila: L?mp?tila, jossa pohjana oleva k?yr? saavuttaa opitun enimm?isnopeuden.\n? V?himm?isnopeus: Pienin nopeus, jonka k?yr? voi pyyt??.\n? Enimm?isnopeus: Suurin nopeus, jonka k?yr? voi pyyt??.\n\nL?mp?tila-alueen ylemm?ss? puolikkaassa, vakaan alueen alapuolella, tasaantunut l?mp?tila laskee opittua nopeutta v?hitellen; nouseva l?mp?tilatrendi nostaa sit?. Tavoitteen l?hell? hystereesi m??ritt?? vakaan alueen, jolla tasainen l?mp?tila pit?? tuuletinkomennon ennallaan ja nouseva tai laskeva trendi s??t?? sit? hitaasti. Alue rajoittuu l?mp?tila-alueen ylemp??n puolikkaaseen ja ulottuu enint??n 5?C tavoitteen yl?puolelle. T?m?n alueen yl?puolella k?yr? oppii nostamaan nopeutta nopeammin. 5?C tavoitteen yl?puolella se pyyt?? enimm?isnopeutta nousun vasteajan j?lkeen, kuitenkin enint??n 5 sekunnin kuluttua.\n\nHystereesi ja vakaa alue voivat pit?? todellisen tuuletinkomennon erill??n pohjana olevasta k?yr?st?. Opittu nopeus s?ilyy keskipisteen alapuolella, mutta palautuu enimm?isnopeuteen, kun Fan Control k?ynnistyy uudelleen, l?mp?tilal?hde ei ole k?ytett?viss? tai l?hde tai nopeustila vaihtuu. Mukautuva ei mittaa kuormitusta, eik? tavoitel?mp?tilaa voida taata: j??hdytys voi olla riitt?m?t?nt? enimm?isnopeudellakin.",
+  "AdaptiveLearnedSpeed": "Opittu tavoitenopeus",
+  "AdaptiveLearnedSpeedShort": "opittu maks.",
+  "AdaptiveStartTemperature": "Aloitusl?mp?tila",
+  "AdaptiveTargetTemperature": "Tavoitel?mp?tila",
   "Auto": "Automaattinen",
   "AutoDescription": "\"Automaattinen\"-tuuletinkäyrä säätyy automaattisesti annetun kuormituslämpötilan mukaan.",
   "CantBeAddedToMix": "Anturia \"{0}\" ei voida lisätä sekoitukseen.",

@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptacyjna",
+  "AdaptiveDescription": "Adaptacyjna krzywa wentylatora jest liniowa i stopniowo dostosowuje wyuczoną prędkość maksymalną do temperatury.\n\n• Temp. początkowa: Temperatura, przy której bazowa krzywa osiąga minimalną prędkość.\n• Temp. docelowa: Temperatura, przy której bazowa krzywa osiąga wyuczoną prędkość maksymalną.\n• Min. prędkość: Najniższa prędkość, jakiej może zażądać krzywa.\n• Maks. prędkość: Najwyższa prędkość, jakiej może zażądać krzywa.\n\nW górnej połowie zakresu temperatur, poniżej stabilnej strefy, ustabilizowana temperatura stopniowo obniża wyuczoną prędkość, a trend wzrostowy ją zwiększa. W pobliżu temperatury docelowej histereza wyznacza stabilną strefę, w której stała temperatura utrzymuje polecenie wentylatora, a trend wzrostowy lub spadkowy stopniowo je dostosowuje. Strefa obejmuje tylko górną połowę zakresu i sięga maksymalnie 5°C powyżej temperatury docelowej. Powyżej tej strefy krzywa szybciej uczy się zwiększać prędkość. Przy temperaturze 5°C powyżej celu żąda maksymalnej prędkości po upływie czasu reakcji na wzrost, nie dłuższego niż 5 sekund.\n\nHistereza i stabilna strefa mogą powodować, że rzeczywiste polecenie odbiega od bazowej krzywej. Wyuczona prędkość jest zachowywana poniżej punktu środkowego, ale resetuje się do maksimum po ponownym uruchomieniu Fan Control, utracie dostępności źródła temperatury lub zmianie źródła bądź trybu prędkości. Adaptacyjna krzywa nie mierzy obciążenia, a temperatura docelowa nie jest gwarantowana: chłodzenie może być niewystarczające nawet przy maksymalnej prędkości.",
+  "AdaptiveLearnedSpeed": "Nauczona prędkość docelowa",
+  "AdaptiveLearnedSpeedShort": "nauczone maksimum",
+  "AdaptiveStartTemperature": "Temp. początkowa",
+  "AdaptiveTargetTemperature": "Temp. docelowa",
   "Auto": "Automatyczna",
   "AutoDescription": "Automatyczna krzywa wentylatora dostosowuje się samodzielnie do wskazanego obciążenia temperaturowego.",
   "CantBeAddedToMix": "\"{0}\" nie może być dodany do krzywej mieszanej.",

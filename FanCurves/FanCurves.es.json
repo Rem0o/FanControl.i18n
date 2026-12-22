@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptativa",
+  "AdaptiveDescription": "La curva adaptativa es lineal y ajusta gradualmente la velocidad máxima aprendida según la temperatura.\n\n• Temperatura inicial: La temperatura a la que la curva subyacente alcanza la velocidad mínima.\n• Temperatura objetivo: La temperatura a la que la curva subyacente alcanza la velocidad máxima aprendida.\n• Velocidad mínima: La velocidad más baja que puede solicitar la curva.\n• Velocidad máxima: La velocidad más alta que puede solicitar la curva.\n\nEn la mitad superior del rango de temperaturas, por debajo de la zona estable, una temperatura estable reduce gradualmente la velocidad aprendida; una tendencia ascendente la aumenta. Cerca de la temperatura objetivo, la histéresis define una zona estable en la que una temperatura constante mantiene la orden del ventilador y una tendencia ascendente o descendente la ajusta lentamente. La zona se limita a la mitad superior y a un máximo de 5°C por encima del objetivo. Por encima de esta zona, la curva aprende a aumentar más rápido. A 5°C por encima del objetivo, solicita la velocidad máxima tras el tiempo de respuesta de subida, con un límite de 5 segundos.\n\nLa histéresis y la zona estable pueden mantener la orden real alejada de la curva subyacente. La velocidad aprendida se conserva por debajo del punto medio, pero se restablece al máximo cuando se reinicia Fan Control, la fuente de temperatura deja de estar disponible o cambia la fuente o el modo de velocidad. La curva adaptativa no mide la carga de trabajo y no garantiza la temperatura objetivo: la refrigeración puede ser insuficiente incluso a la velocidad máxima.",
+  "AdaptiveLearnedSpeed": "Velocidad objetivo aprendida",
+  "AdaptiveLearnedSpeedShort": "máximo aprendido",
+  "AdaptiveStartTemperature": "Temperatura inicial",
+  "AdaptiveTargetTemperature": "Temperatura objetivo",
   "Auto": "Auto",
   "AutoDescription": "La curva auto se ajustará automáticamente para adaptarse a la temperatura.",
   "CantBeAddedToMix": "\"{0}\" no se puede añadir al mix.",

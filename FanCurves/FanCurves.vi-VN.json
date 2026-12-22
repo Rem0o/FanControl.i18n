@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Thích ứng",
+  "AdaptiveDescription": "Đường cong Thích ứng dùng đường tuyến tính và điều chỉnh dần tốc độ tối đa đã học theo nhiệt độ.\n\n• Nhiệt độ bắt đầu: Nhiệt độ tại đó đường cong cơ sở đạt tốc độ tối thiểu.\n• Nhiệt độ mục tiêu: Nhiệt độ tại đó đường cong cơ sở đạt tốc độ tối đa đã học.\n• Tốc độ tối thiểu: Tốc độ thấp nhất đường cong có thể yêu cầu.\n• Tốc độ tối đa: Tốc độ cao nhất đường cong có thể yêu cầu.\n\nTrong nửa trên dải nhiệt độ, bên dưới vùng ổn định, nhiệt độ ổn định dần làm giảm tốc độ đã học; xu hướng tăng nhiệt độ làm tăng tốc độ đó. Gần mục tiêu, độ trễ xác định vùng ổn định: nhiệt độ ổn định thì giữ nguyên lệnh quạt, còn xu hướng tăng hoặc giảm sẽ điều chỉnh lệnh từ từ. Vùng này chỉ ở nửa trên và tối đa cao hơn mục tiêu 5°C. Trên vùng này, đường cong học cách tăng tốc nhanh hơn. Cao hơn mục tiêu 5°C, đường cong yêu cầu tốc độ tối đa sau thời gian phản hồi tăng, tối đa 5 giây.\n\nĐộ trễ và vùng ổn định có thể khiến lệnh thực tế khác đường cong cơ sở. Tốc độ đã học được giữ bên dưới điểm giữa, nhưng đặt lại về tối đa khi Fan Control khởi động lại, nguồn nhiệt độ không khả dụng hoặc nguồn/chế độ tốc độ thay đổi. Thích ứng không đo mức tải và không đảm bảo nhiệt độ mục tiêu: làm mát có thể không đủ ngay cả ở tốc độ tối đa.",
+  "AdaptiveLearnedSpeed": "Tốc độ mục tiêu đã học",
+  "AdaptiveLearnedSpeedShort": "tối đa đã học",
+  "AdaptiveStartTemperature": "Nhiệt độ bắt đầu",
+  "AdaptiveTargetTemperature": "Nhiệt độ mục tiêu",
   "Auto": "Tự động",
   "AutoDescription": "Đường cong tự động sẽ tự điều chỉnh để khớp với nhiệt độ tải đặt ra.",
   "CantBeAddedToMix": "\"{0}\" không thể thêm vào trộn.",

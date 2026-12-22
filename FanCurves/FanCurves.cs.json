@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptivní",
+  "AdaptiveDescription": "Adaptivní režim používá lineární křivku ventilátoru a pomalu upravuje naučenou maximální rychlost podle teploty.\n\n• Počáteční teplota: Teplota, při které základní křivka dosáhne minimální rychlosti.\n• Cílová teplota: Teplota, při které základní křivka dosáhne naučené maximální rychlosti.\n• Minimální rychlost: Nejnižší rychlost, kterou může křivka požadovat.\n• Maximální rychlost: Nejvyšší rychlost, kterou může křivka požadovat.\n\nV horní polovině teplotního rozsahu, pod stabilní zónou, ustálená teplota postupně snižuje naučenou rychlost; rostoucí trend ji zvyšuje. V blízkosti cílové teploty vytváří hystereze stabilní zónu, ve které ustálená teplota drží příkaz ventilátoru a rostoucí či klesající trend jej pomalu upravuje. Zóna je omezena na horní polovinu a nejvýše 5°C nad cílovou teplotu. Nad touto zónou se křivka učí zvyšovat rychleji. Při 5°C nad cílovou teplotou požaduje maximální rychlost po uplynutí doby odezvy při zvyšování, nejvýše však 5 sekund.\n\nHystereze a stabilní zóna mohou udržovat skutečný příkaz odlišný od základní křivky. Naučená rychlost se zachovává pod středem, ale při restartu Fan Control, nedostupnosti zdroje teploty nebo změně zdroje či režimu rychlosti se resetuje na maximum. Adaptivní režim neměří zátěž a cílová teplota není zaručena: chlazení nemusí být dostatečné ani při maximální rychlosti.",
+  "AdaptiveLearnedSpeed": "Naučená cílová rychlost",
+  "AdaptiveLearnedSpeedShort": "naučené maximum",
+  "AdaptiveStartTemperature": "Počáteční teplota",
+  "AdaptiveTargetTemperature": "Cílová teplota",
   "Auto": "Automaticky",
   "AutoDescription": "Automatická křivka ventilátoru se automaticky přizpůsobí dané teplotě zátěže.",
   "CantBeAddedToMix": "\"{0}\" nelze přidat do mixu.",

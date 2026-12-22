@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptativa",
+  "AdaptiveDescription": "A curva adaptativa é linear e ajusta gradualmente a velocidade máxima aprendida com base na temperatura.\n\n• Temp. inicial: A temperatura em que a curva base atinge a velocidade mínima.\n• Temp. alvo: A temperatura em que a curva base atinge a velocidade máxima aprendida.\n• Velocidade mín.: A menor velocidade que a curva pode solicitar.\n• Velocidade máx.: A maior velocidade que a curva pode solicitar.\n\nNa metade superior da faixa de temperatura, abaixo da zona estável, uma temperatura estabilizada reduz gradualmente a velocidade aprendida; uma tendência de alta a aumenta. Perto da temperatura-alvo, a histerese define uma zona estável em que uma temperatura constante mantém o comando da ventoinha, enquanto uma tendência de alta ou de queda o ajusta gradualmente. A zona fica restrita à metade superior e a, no máximo, 5°C acima da temperatura-alvo. Acima dessa zona, a curva aprende a aumentar a velocidade mais rapidamente. A 5°C acima da temperatura-alvo, ela solicita a velocidade máxima após o tempo de resposta de aumento, limitado a 5 segundos.\n\nA histerese e a zona estável podem manter o comando real diferente do definido pela curva base. A velocidade aprendida é mantida abaixo do ponto médio, mas é redefinida para o máximo quando o Fan Control é reiniciado, a fonte de temperatura fica indisponível ou a fonte ou o modo de velocidade muda. O modo adaptativo não mede a carga de trabalho, e a temperatura-alvo não é garantida: o resfriamento pode ser insuficiente mesmo na velocidade máxima.",
+  "AdaptiveLearnedSpeed": "Velocidade-alvo aprendida",
+  "AdaptiveLearnedSpeedShort": "máximo aprendido",
+  "AdaptiveStartTemperature": "Temp. inicial",
+  "AdaptiveTargetTemperature": "Temp. alvo",
   "Auto": "Automática",
   "AutoDescription": "A curva automática ajustará automaticamente para corresponder à temperatura de carga fornecida.",
   "CantBeAddedToMix": "\"{0}\" não pode ser adicionado à mistura.",

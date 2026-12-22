@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Uyarlamalı",
+  "AdaptiveDescription": "Uyarlamalı, doğrusal bir fan eğrisi kullanır ve sıcaklığa göre öğrendiği en yüksek hızı yavaşça ayarlar.\n\n• Başlangıç sıcaklığı: Temel eğrinin minimum hıza ulaştığı sıcaklık.\n• Hedef sıcaklık: Temel eğrinin öğrenilen maksimum hıza ulaştığı sıcaklık.\n• Minimum hız: Eğrinin isteyebileceği en düşük hız.\n• Maksimum hız: Eğrinin isteyebileceği en yüksek hız.\n\nSıcaklık aralığının üst yarısında, kararlı bölgenin altında, sıcaklık dengelenince öğrenilen hız zamanla düşer; yükselen eğilimde artar. Hedefe yakın histerezis bir kararlı bölge tanımlar: sıcaklık sabitse fan komutu korunur, yükselme veya düşme eğiliminde yavaşça ayarlanır. Bölge üst yarıyla sınırlıdır ve hedefin en fazla 5°C üzerine çıkar. Üstünde eğri hızı daha hızlı artırmayı öğrenir. Hedefin 5°C üstünde, artış tepki süresi dolunca (en fazla 5 saniyede) maksimum hız istenir.\n\nHisterezis ve kararlı bölge gerçek komutu temel eğriden uzak tutabilir. Öğrenilen hız orta noktanın altında korunur; Fan Control yeniden başlatıldığında, sıcaklık kaynağı kullanılamadığında veya kaynak/hız modu değiştiğinde maksimuma sıfırlanır. Uyarlamalı iş yükünü ölçmez ve hedef sıcaklığı garanti etmez: maksimum hızda bile soğutma yetersiz kalabilir.",
+  "AdaptiveLearnedSpeed": "Öğrenilen hedef hız",
+  "AdaptiveLearnedSpeedShort": "öğrenilen maks.",
+  "AdaptiveStartTemperature": "Başlangıç sıcaklığı",
+  "AdaptiveTargetTemperature": "Hedef sıcaklık",
   "Auto": "Otomatik",
   "AutoDescription": "Otomatik fan eğrisi, verilen yük sıcaklığına uyacak şekilde otomatik olarak ayarlanacaktır.",
   "CantBeAddedToMix": "\"{0}\" karışıma eklenemez.",

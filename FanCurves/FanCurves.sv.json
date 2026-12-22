@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptiv",
+  "AdaptiveDescription": "Adaptiv använder en linjär fläktkurva och justerar långsamt den inlärda maxhastigheten utifrån temperaturen.\n\n• Starttemperatur: Temperaturen då grundkurvan når minimihastigheten.\n• Måltemperatur: Temperaturen då grundkurvan når den inlärda maxhastigheten.\n• Minhastighet: Den lägsta hastighet kurvan kan begära.\n• Maxhastighet: Den högsta hastighet kurvan kan begära.\n\nI den övre halvan av temperaturområdet, under den stabila zonen, sänker en stabiliserad temperatur gradvis den inlärda hastigheten; en stigande trend höjer den. Nära målet definierar hysteres en stabil zon: jämn temperatur håller fläktkommandot, medan en stigande eller sjunkande trend justerar det långsamt. Zonen begränsas till den övre halvan och högst 5°C över målet. Ovanför zonen lär kurvan sig att öka snabbare. Vid 5°C över målet begärs maxhastighet efter ökningens svarstid, dock högst 5 sekunder.\n\nHysteres och den stabila zonen kan hålla det faktiska kommandot skilt från kurvan. Den inlärda hastigheten behålls under mittpunkten, men återställs till max när Fan Control startas om, temperatursensorn blir otillgänglig eller källa/hastighetsläge ändras. Adaptiv mäter inte arbetsbelastningen och garanterar inte måltemperaturen: kylningen kan vara otillräcklig även vid maxhastighet.",
+  "AdaptiveLearnedSpeed": "Inlärd målhastighet",
+  "AdaptiveLearnedSpeedShort": "inlärt max",
+  "AdaptiveStartTemperature": "Starttemperatur",
+  "AdaptiveTargetTemperature": "Måltemperatur",
   "Auto": "Auto",
   "AutoDescription": "Den automatiska fläktkurvan justerar %-satsen så att den givna temperaturen hålls vid belastning.",
   "CantBeAddedToMix": "\"{0}\" kan inte blandas.",

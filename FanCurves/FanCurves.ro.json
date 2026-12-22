@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptivă",
+  "AdaptiveDescription": "Curba adaptivă a ventilatorului este liniară și ajustează treptat viteza maximă învățată în funcție de temperatură.\n\n• Temp. de pornire: Temperatura la care curba de bază atinge viteza minimă.\n• Temp. țintă: Temperatura la care curba de bază atinge viteza maximă învățată.\n• Viteză min.: Cea mai mică viteză pe care o poate solicita curba.\n• Viteză max.: Cea mai mare viteză pe care o poate solicita curba.\n\nÎn jumătatea superioară a intervalului de temperatură, sub zona stabilă, o temperatură stabilizată reduce treptat viteza învățată, iar o tendință de creștere o mărește. În apropierea temperaturii țintă, histerezisul definește o zonă stabilă în care o temperatură constantă menține comanda ventilatorului, iar o tendință de creștere sau scădere o ajustează treptat. Zona este limitată la jumătatea superioară și la cel mult 5°C peste temperatura țintă. Deasupra acestei zone, curba învață să crească viteza mai repede. La 5°C peste temperatura țintă, solicită viteza maximă după timpul de răspuns la creștere, limitat la 5 secunde.\n\nHisterezisul și zona stabilă pot menține comanda efectivă diferită de cea a curbei de bază. Viteza învățată este păstrată sub punctul median, dar se resetează la maxim când Fan Control repornește, sursa de temperatură devine indisponibilă sau se schimbă sursa ori modul de viteză. Modul adaptiv nu măsoară sarcina de lucru, iar temperatura țintă nu este garantată: răcirea poate fi insuficientă chiar și la viteza maximă.",
+  "AdaptiveLearnedSpeed": "Viteză țintă învățată",
+  "AdaptiveLearnedSpeedShort": "maxim învățat",
+  "AdaptiveStartTemperature": "Temp. de pornire",
+  "AdaptiveTargetTemperature": "Temp. țintă",
   "Auto": "Auto",
   "AutoDescription": "Curba automată a ventilatorului se ajustează automat pentru a corespunde temperaturii de sarcină specificate.",
   "CantBeAddedToMix": "\"{0}\" nu poate fi adăugat în mix.",

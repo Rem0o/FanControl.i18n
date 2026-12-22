@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptívna",
+  "AdaptiveDescription": "Adaptívna krivka používa lineárny priebeh a podľa teploty pomaly upravuje naučenú maximálnu rýchlosť.\n\n• Počiatočná teplota: Teplota, pri ktorej krivka dosiahne minimálnu rýchlosť.\n• Cieľová teplota: Teplota, pri ktorej krivka dosiahne naučenú maximálnu rýchlosť.\n• Minimálna rýchlosť: Najnižšia rýchlosť, ktorú môže krivka požadovať.\n• Maximálna rýchlosť: Najvyššia rýchlosť, ktorú môže krivka požadovať.\n\nV hornej polovici rozsahu, pod stabilnou zónou, ustálená teplota postupne znižuje naučenú rýchlosť; rastúci trend ju zvyšuje. Blízko cieľa hysterézia určuje stabilnú zónu: pri ustálenej teplote drží príkaz ventilátora, pri rastúcom či klesajúcom trende ho pomaly upravuje. Zóna je len v hornej polovici a siaha najviac 5°C nad cieľ. Nad ňou sa krivka učí zvyšovať rýchlosť rýchlejšie. Pri 5°C nad cieľom požaduje maximum po čase odozvy pri zvyšovaní, najneskôr po 5 sekundách.\n\nHysterézia a stabilná zóna môžu udržať skutočný príkaz odlišný od krivky. Pod stredom rozsahu sa naučená rýchlosť zachováva; pri reštarte Fan Control, nedostupnom zdroji teploty alebo zmene zdroja či režimu rýchlosti sa však obnoví maximum. Adaptívna krivka nemeria záťaž ani nezaručuje cieľovú teplotu: chladenie nemusí stačiť ani pri maximálnej rýchlosti.",
+  "AdaptiveLearnedSpeed": "Naučená cieľová rýchlosť",
+  "AdaptiveLearnedSpeedShort": "naučené maximum",
+  "AdaptiveStartTemperature": "Počiatočná teplota",
+  "AdaptiveTargetTemperature": "Cieľová teplota",
   "Auto": "Automaticky",
   "AutoDescription": "Automatická krivka ventilátora sa automaticky prispôsobí danej teplote zaťaženia.",
   "CantBeAddedToMix": "\"{0}\" nie je možné pridať do mixu.",

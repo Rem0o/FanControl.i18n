@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptive",
+  "AdaptiveDescription": "Adaptive uses a linear fan curve and slowly adjusts its learned top speed based on temperature.\n\n• Start temp: The temperature at which the underlying curve reaches the minimum speed.\n• Target temp: The temperature at which the underlying curve reaches the learned top speed.\n• Min speed: The lowest speed the curve can request.\n• Max speed: The highest speed the curve can request.\n\nIn the upper half of the temperature range, below the stable zone, a settled temperature gradually lowers the learned speed; a rising trend increases it. Near the target, hysteresis defines a stable zone where a steady temperature holds the fan command and a rising or falling trend slowly adjusts it. The zone is limited to the upper half and at most 5°C above the target. Above this zone, the curve learns up faster. At 5°C above the target, it requests maximum after the up response time, capped at 5 seconds.\n\nHysteresis and the stable zone can hold the actual command away from the underlying curve. The learned speed is retained below the midpoint, but resets to maximum when Fan Control restarts, the temperature source becomes unavailable, or the source or speed mode changes. Adaptive does not measure workload, and the target temperature is not guaranteed: cooling may be insufficient even at maximum speed.",
+  "AdaptiveLearnedSpeed": "Learned target speed",
+  "AdaptiveLearnedSpeedShort": "learned max",
+  "AdaptiveStartTemperature": "Start temp",
+  "AdaptiveTargetTemperature": "Target temp",
   "Auto": "Auto",
   "AutoDescription": "The auto fan curve will automatically adjust itself to match the given load temperature.",
   "CantBeAddedToMix": "\"{0}\" can't be added to the mix.",

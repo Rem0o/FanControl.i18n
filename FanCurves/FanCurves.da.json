@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptiv",
+  "AdaptiveDescription": "Adaptiv bruger en lineær ventilatorkurve og justerer langsomt den indlærte tophastighed ud fra temperaturen.\n\n• Starttemperatur: Den temperatur, hvor den underliggende kurve når minimumshastigheden.\n• Måltemperatur: Den temperatur, hvor den underliggende kurve når den indlærte tophastighed.\n• Minimumshastighed: Den laveste hastighed, kurven kan anmode om.\n• Maksimumshastighed: Den højeste hastighed, kurven kan anmode om.\n\nI den øverste halvdel af temperaturområdet, under den stabile zone, sænker en stabil temperatur gradvist den indlærte hastighed, mens en stigende tendens øger den. Tæt på måltemperaturen definerer hysterese en stabil zone, hvor en stabil temperatur fastholder ventilatorkommandoen, og en stigende eller faldende tendens langsomt justerer den. Zonen er begrænset til den øverste halvdel og højst 5°C over måltemperaturen. Over denne zone indlærer kurven en hurtigere stigning. Ved 5°C over måltemperaturen anmoder den om maksimumshastighed efter stigningsresponstiden, dog højst 5 sekunder.\n\nHysterese og den stabile zone kan holde den faktiske kommando væk fra den underliggende kurve. Den indlærte hastighed bevares under midtpunktet, men nulstilles til maksimum, når Fan Control genstartes, temperaturkilden bliver utilgængelig, eller kilden eller hastighedstilstanden ændres. Adaptiv måler ikke arbejdsbelastningen, og måltemperaturen er ikke garanteret: kølingen er muligvis utilstrækkelig selv ved maksimumshastighed.",
+  "AdaptiveLearnedSpeed": "Indlært målhastighed",
+  "AdaptiveLearnedSpeedShort": "indlært maksimum",
+  "AdaptiveStartTemperature": "Starttemperatur",
+  "AdaptiveTargetTemperature": "Måltemperatur",
   "Auto": "Auto",
   "AutoDescription": "Den automatiske blæserkurve justerer sig automatisk for at matche den angivne belastningstemperatur.",
   "CantBeAddedToMix": "\"{0}\" kan ikke tilføjes til mixet.",

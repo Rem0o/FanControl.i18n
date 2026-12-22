@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adattiva",
+  "AdaptiveDescription": "La modalit? adattiva usa una curva lineare per la ventola e regola lentamente la velocit? massima appresa in base alla temperatura.\n\n? Temp. iniziale: temperatura alla quale la curva sottostante raggiunge la velocit? minima.\n? Temp. obiettivo: temperatura alla quale la curva sottostante raggiunge la velocit? massima appresa.\n? Velocit? min.: velocit? pi? bassa che la curva pu? richiedere.\n? Velocit? max.: velocit? pi? alta che la curva pu? richiedere.\n\nNella met? superiore dell?intervallo di temperatura, sotto la zona stabile, una temperatura stabilizzata riduce gradualmente la velocit? appresa; una tendenza al rialzo la aumenta. Vicino all?obiettivo, l?isteresi definisce una zona stabile in cui una temperatura costante mantiene invariato il comando della ventola, mentre una tendenza al rialzo o al ribasso lo regola lentamente. La zona ? limitata alla met? superiore e al massimo a 5?C sopra l?obiettivo. Oltre questa zona, la curva impara ad aumentare la velocit? pi? rapidamente. A 5?C sopra l?obiettivo, richiede la velocit? massima dopo il tempo di risposta all?aumento, fino a un massimo di 5 secondi.\n\nL?isteresi e la zona stabile possono mantenere il comando effettivo distante dalla curva sottostante. La velocit? appresa viene mantenuta sotto il punto medio, ma si reimposta al massimo quando Fan Control viene riavviato, la sorgente di temperatura non ? disponibile oppure cambia la sorgente o la modalit? di velocit?. La modalit? adattiva non misura il carico e la temperatura obiettivo non ? garantita: il raffreddamento potrebbe non essere sufficiente neanche alla velocit? massima.",
+  "AdaptiveLearnedSpeed": "Velocit? obiettivo appresa",
+  "AdaptiveLearnedSpeedShort": "max appreso",
+  "AdaptiveStartTemperature": "Temp. iniziale",
+  "AdaptiveTargetTemperature": "Temp. obiettivo",
   "Auto": "Auto",
   "AutoDescription": "La curva automatica della ventola si adatterà automaticamente alla temperatura sotto carico.",
   "CantBeAddedToMix": "\"{0}\" non può essere aggiunto al mix.",

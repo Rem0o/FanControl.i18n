@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adaptatif",
+  "AdaptiveDescription": "Le mode adaptatif utilise une courbe de ventilation lin?aire et ajuste lentement sa vitesse maximale apprise en fonction de la temp?rature.\n\n? Temp. de d?part : temp?rature ? laquelle la courbe sous-jacente atteint la vitesse minimale.\n? Temp. cible : temp?rature ? laquelle la courbe sous-jacente atteint la vitesse maximale apprise.\n? Vitesse min. : vitesse la plus faible que la courbe peut demander.\n? Vitesse max. : vitesse la plus ?lev?e que la courbe peut demander.\n\nDans la moiti? sup?rieure de la plage de temp?ratures, sous la zone stable, une temp?rature stabilis?e diminue progressivement la vitesse apprise ; une tendance ? la hausse l?augmente. Pr?s de la cible, l?hyst?r?sis d?finit une zone stable o? une temp?rature constante maintient la commande du ventilateur, tandis qu?une tendance ? la hausse ou ? la baisse l?ajuste lentement. Cette zone est limit?e ? la moiti? sup?rieure et s??tend au maximum jusqu?? 5?C au-dessus de la cible. Au-del?, la courbe apprend ? augmenter la vitesse plus rapidement. ? 5?C au-dessus de la cible, elle demande la vitesse maximale apr?s le d?lai de r?ponse ? la hausse, plafonn? ? 5 secondes.\n\nL?hyst?r?sis et la zone stable peuvent maintenir la commande r?elle ? l??cart de la courbe sous-jacente. La vitesse apprise est conserv?e sous le point m?dian, mais revient au maximum au red?marrage de Fan Control, si la source de temp?rature devient indisponible ou si la source ou le mode de vitesse change. Le mode adaptatif ne mesure pas la charge, et la temp?rature cible n?est pas garantie : le refroidissement peut ?tre insuffisant m?me ? vitesse maximale.",
+  "AdaptiveLearnedSpeed": "Vitesse cible apprise",
+  "AdaptiveLearnedSpeedShort": "max. appris",
+  "AdaptiveStartTemperature": "Temp. de d?part",
+  "AdaptiveTargetTemperature": "Temp. cible",
   "Auto": "Auto",
   "AutoDescription": "La courbe automatique s'ajustera automatiquement pour correspondre à la température de charge donnée.",
   "CantBeAddedToMix": "\"{0}\" ne peut pas être ajouté au mix.",

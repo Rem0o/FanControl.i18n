@@ -1,4 +1,10 @@
 ﻿{
+  "Adaptive": "Adapt?v",
+  "AdaptiveDescription": "Az adapt?v m?d line?ris ventil?torg?rb?t haszn?l, ?s a h?m?rs?klet alapj?n lassan m?dos?tja a megtanult maxim?lis sebess?get.\n\n? Kezd? h?m?rs?klet: az a h?m?rs?klet, amelyn?l az alapul szolg?l? g?rbe el?ri a minim?lis sebess?get.\n? C?lh?m?rs?klet: az a h?m?rs?klet, amelyn?l az alapul szolg?l? g?rbe el?ri a megtanult maxim?lis sebess?get.\n? Minim?lis sebess?g: a g?rbe ?ltal k?rhet? legalacsonyabb sebess?g.\n? Maxim?lis sebess?g: a g?rbe ?ltal k?rhet? legnagyobb sebess?g.\n\nA h?m?rs?klet-tartom?ny fels? fel?ben, a stabil z?na alatt a kiegyenl?t?d?tt h?m?rs?klet fokozatosan cs?kkenti a megtanult sebess?get; az emelked? tendencia n?veli. A c?l k?zel?ben a hiszter?zis stabil z?n?t hat?roz meg: ?lland? h?m?rs?kleten a ventil?tor vez?rl?jele v?ltozatlan marad, az emelked? vagy cs?kken? tendencia pedig lassan m?dos?tja. A z?na a tartom?ny fels? fel?re korl?toz?dik, ?s legfeljebb 5?C-kal ny?lik a c?l f?l?. E z?na felett a g?rbe gyorsabban tanulja meg n?velni a sebess?get. A c?ln?l 5?C-kal magasabb h?m?rs?kleten a felfel? t?rt?n? v?laszid? letelte ut?n maxim?lis sebess?get k?r, legfeljebb 5 m?sodperc eltelt?vel.\n\nA hiszter?zis ?s a stabil z?na miatt a t?nyleges vez?rl?jel elt?rhet az alapul szolg?l? g?rb?t?l. A megtanult sebess?g a k?z?ppont alatt megmarad, de maxim?lisra ?ll vissza a Fan Control ?jraind?t?sakor, a h?m?rs?klet-forr?s el?rhetetlenn? v?l?sakor, illetve a forr?s vagy a sebess?gm?d megv?ltoz?sakor. Az adapt?v m?d nem m?ri a terhel?st, ?s a c?lh?m?rs?klet nem garant?lt: a h?t?s maxim?lis sebess?gn?l is el?gtelen lehet.",
+  "AdaptiveLearnedSpeed": "Megtanult c?lsebess?g",
+  "AdaptiveLearnedSpeedShort": "tanult max.",
+  "AdaptiveStartTemperature": "Kezd? h?m?rs?klet",
+  "AdaptiveTargetTemperature": "C?lh?m?rs?klet",
   "Auto": "Auto",
   "AutoDescription": "Az Auto ventilátor-görbe automatikusan az adott terhelési hőmérséklethez igazodik.",
   "CantBeAddedToMix": "\"{0}\" nem adható hozzá a Mix-hez.",

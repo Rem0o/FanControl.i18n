@@ -1,4 +1,10 @@
-{
+﻿{
+  "Adaptive": "Adaptiv",
+  "AdaptiveDescription": "Adaptiv bruker en lineær viftekurve og justerer gradvis den innlærte makshastigheten basert på temperaturen.\n\n• Starttemp.: Temperaturen der den underliggende kurven når minimumshastigheten.\n• Måltemp.: Temperaturen der den underliggende kurven når den innlærte makshastigheten.\n• Min. hastighet: Den laveste hastigheten kurven kan be om.\n• Maks. hastighet: Den høyeste hastigheten kurven kan be om.\n\nI øvre halvdel av temperaturområdet, under den stabile sonen, senker en stabil temperatur gradvis den innlærte hastigheten; en stigende trend øker den. Nær måltemperaturen definerer hysterese en stabil sone der en stabil temperatur holder viftekommandoen, mens en stigende eller fallende trend justerer den gradvis. Sonen er begrenset til øvre halvdel og maksimalt 5°C over måltemperaturen. Over denne sonen lærer kurven raskere opp. Ved 5°C over måltemperaturen ber den om maksimal hastighet etter opp-responstiden, begrenset til 5 sekunder.\n\nHysterese og den stabile sonen kan holde den faktiske kommandoen forskjellig fra den underliggende kurven. Den innlærte hastigheten beholdes under midtpunktet, men tilbakestilles til maksimum når Fan Control startes på nytt, temperaturkilden blir utilgjengelig, eller kilden eller hastighetsmodusen endres. Adaptiv måler ikke arbeidsbelastning, og måltemperaturen er ikke garantert: kjølingen kan være utilstrekkelig selv ved maksimal hastighet.",
+  "AdaptiveLearnedSpeed": "Innlært målhastighet",
+  "AdaptiveLearnedSpeedShort": "innlært maks",
+  "AdaptiveStartTemperature": "Starttemp.",
+  "AdaptiveTargetTemperature": "Måltemp.",
   "Auto": "Auto",
   "AutoDescription": "Auto-viftekurven vil automatisk justere seg selv for å samsvare med den angitte belastningstemperaturen.",
   "CantBeAddedToMix": "«{0}» kan ikke legges til i miksen.",
