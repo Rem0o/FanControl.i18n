@@ -5,6 +5,7 @@
   "Controller": "Contrôleur (divers tiers)",
   "CopyLHMLog": "Copier le rapport LHM dans le presse-papiers",
   "CPU": "CPU",
+  "Driver": "Driver",
   "EmbeddedEC": "EC intégré (ASUS)",
   "Enabled": "Activé",
   "EnabledWillOverrideLHM": "Activé (remplacera LHM)",

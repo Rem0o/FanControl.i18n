@@ -1,4 +1,4 @@
-{
+﻿{
   "AscendingRpmValues": "昇順のRPM値",
   "CalibrationAvoidColumn": "回避",
   "CalibrationAvoidColumnTooltip": "ポイントを回避領域の一部としてマークします",
@@ -46,6 +46,7 @@
   "PawnIoInformationPart3": "このドライバーをインストールしなくてもFan Controlは使用できますが、LibreHardwareMonitorに関連する組み込みセンサーはすべて利用できません。",
   "PawnIoInformationPart4": "NvAPI、ADLX、プラグインなど、その他のセンサープロバイダーはこれまで通り利用できます。",
   "PawnIoInstallationRequired": "PawnIOのインストールが必要です",
+  "PawnIoInstallFailed": "PawnIO could not be installed. LibreHardwareMonitor sensors may be unavailable.",
   "PawnIoUpdate": "Fan Controlを動作させるには、新しいバージョンのPawnIOカーネルドライバーが必要です。下のボタンをクリックして次のバージョンをインストールしてください：{0}",
   "PaypalDialogPart1": "Fan Control開発者からのメッセージ",
   "PaypalDialogPart2": "こんにちは！開発者のRémiです。",
@@ -61,6 +62,7 @@
   "ReadEULA": "エンドユーザー使用許諾契約（EULA）の項目に少しだけ目を通してみてください。短い内容ですのでご安心ください。後から「情報」の項目でいつでも確認できます。",
   "RefreshingAfterSleep": "スリープ復帰後にFan Controlを更新中",
   "RefreshRequested": "このセンサーソースから更新が要求されました：{0}",
+  "SilenceUnhandledException": "Silence unhandled exceptions until full exit",
   "TwoPointsRequired": "少なくとも2つのポイントが必要です",
   "UnexpectedErrorOccurred": "予期しないエラーが発生しました。詳細はログファイルに記録されています。",
   "UnexpectedErrorSeeLog": "予期しないエラーが発生しました。詳細はログファイルを確認してください。",

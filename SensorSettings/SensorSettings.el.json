@@ -5,6 +5,7 @@
   "Controller": "Controller (διάφορα απο τρίτους)",
   "CopyLHMLog": "Αντιγραφή της αναφοράς του LHM στο πρόχειρο",
   "CPU": "CPU",
+  "Driver": "Driver",
   "EmbeddedEC": "Εσωματωμένο EC (μόνο για ASUS)",
   "Enabled": "Ενεργοποιημένο",
   "EnabledWillOverrideLHM": "Ενεργοποιημένο (θα παρακάμψει το LHM)",

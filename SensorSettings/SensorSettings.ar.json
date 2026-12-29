@@ -5,6 +5,7 @@
   "Controller": "المراقب المالي (أطراف ثالثة مختلفة)",
   "CopyLHMLog": "نسخ تقرير LHM إلى الحافظة",
   "CPU": "وحدة المعالجة المركزية",
+  "Driver": "Driver",
   "EmbeddedEC": "EC المضمنة (ASUS)",
   "Enabled": "ممكّنة",
   "EnabledWillOverrideLHM": "ممكّن (سوف يتجاوز LHM)",
