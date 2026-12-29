@@ -5,6 +5,7 @@
   "Controller": "控制器（各种第三方）",
   "CopyLHMLog": "复制 LHM 报告到剪贴板",
   "CPU": "CPU",
+  "Driver": "Driver",
   "EmbeddedEC": "嵌入式 EC（华硕）",
   "Enabled": "启用",
   "EnabledWillOverrideLHM": "启用（将覆盖 LHM）",

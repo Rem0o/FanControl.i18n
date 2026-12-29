@@ -5,6 +5,7 @@
   "Controller": "Kontroller (különböző harmadik felek)",
   "CopyLHMLog": "LHM jelentés másolása a vágólapra",
   "CPU": "CPU",
+  "Driver": "Driver",
   "EmbeddedEC": "Beágyazott EC (ASUS)",
   "Enabled": "Engedélyezve",
   "EnabledWillOverrideLHM": "Engedélyezve (felülbírálja az LHM-et)",

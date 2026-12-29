@@ -1,10 +1,11 @@
-{
+﻿{
   "ADLX": "AMD ADLX（AMD GPU、RDNA以降）",
   "ApplicationWillRefresh": "アプリを更新します。",
   "BeforeRefreshingConfigurationChanged": "現在の構成が変更されています。更新する前に保存しますか？",
   "Controller": "コントローラー（各種サードパーティー製）",
   "CopyLHMLog": "LHMのレポートをクリップボードにコピー",
   "CPU": "CPU",
+  "Driver": "Driver",
   "EmbeddedEC": "組み込みEC（ASUSのみ）",
   "Enabled": "有効",
   "EnabledWillOverrideLHM": "有効（LHMを上書きします）",

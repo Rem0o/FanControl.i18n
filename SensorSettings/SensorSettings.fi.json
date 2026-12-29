@@ -5,6 +5,7 @@
   "Controller": "Ohjaimet (useilta kolmansilta osapuolilta)",
   "CopyLHMLog": "Kopioi LibreHardwareMonitorin raportti leikepöydälle",
   "CPU": "Prosessori",
+  "Driver": "Driver",
   "EmbeddedEC": "Sisäinen ohjain, \"EC\" (ASUS)",
   "Enabled": "Käytössä",
   "EnabledWillOverrideLHM": "Käytössä (ohittaa kierrosluvun)",

@@ -5,6 +5,7 @@
   "Controller": "컨트롤러 (다양한 서드 파티)",
   "CopyLHMLog": "LHM 보고서를 클립보드에 복사",
   "CPU": "CPU",
+  "Driver": "Driver",
   "EmbeddedEC": "임베디드 EC (ASUS 전용)",
   "Enabled": "사용함",
   "EnabledWillOverrideLHM": "사용함 (LHM을 재정의함)",

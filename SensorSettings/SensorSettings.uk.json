@@ -5,6 +5,7 @@
   "Controller": "Контролер (різні сторонні виробники)",
   "CopyLHMLog": "Скопіювати звіт LHM в буфер обміну",
   "CPU": "CPU",
+  "Driver": "Driver",
   "EmbeddedEC": "Embedded EC (ASUS)",
   "Enabled": "Увімкнено",
   "EnabledWillOverrideLHM": "Увімкнено (перекриє LHM)",

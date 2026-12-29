@@ -5,6 +5,7 @@
   "Controller": "בקר (יצרנים שונים)",
   "CopyLHMLog": "העתק דו\"ח LHM ללוח",
   "CPU": "מעבד (CPU)",
+  "Driver": "Driver",
   "EmbeddedEC": "EC משולב (ASUS)",
   "Enabled": "מופעל",
   "EnabledWillOverrideLHM": "מופעל (יעקוף את LHM)",

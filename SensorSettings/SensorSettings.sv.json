@@ -5,6 +5,7 @@
   "Controller": "Styrsystem från tredje part",
   "CopyLHMLog": "Kopiera LHM-rapport till urklipp",
   "CPU": "CPU",
+  "Driver": "Driver",
   "EmbeddedEC": "Inbyggt styrsystem (endast ASUS)",
   "Enabled": "Aktiverad",
   "EnabledWillOverrideLHM": "Aktiverad (förbigår LHM)",

@@ -5,6 +5,7 @@
   "Controller": "Bộ điều khiển (nhiều bên thứ ba)",
   "CopyLHMLog": "Sao chép báo cáo LHM vào clipboard",
   "CPU": "CPU",
+  "Driver": "Driver",
   "EmbeddedEC": "Embedded EC (chỉ dành cho ASUS)",
   "Enabled": "Đã bật",
   "EnabledWillOverrideLHM": "Đã bật (sẽ ghi đè LHM)",
