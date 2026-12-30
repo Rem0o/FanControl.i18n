@@ -1,8 +1,8 @@
 ﻿{
   "AddTrayIconSpeed": "Aggiungi velocità (%) della ventola alla barra delle applicazioni",
   "AddTrayIconTemp": "Aggiungi temperatura alla barra delle applicazioni",
-  "CustomTrayIcons": "Custom tray icons",
-  "DefaultTrayIcon": "Default tray icon",
+  "CustomTrayIcons": "Icone personalizzate nella barra delle applicazioni",
+  "DefaultTrayIcon": "Icona predefinita nella barra delle applicazioni",
   "DefaultTrayIconColor": "Colore predefinito dell’icona nella barra delle applicazioni",
   "MissingTrayIconSensor": "Icona del sensore, nella barra delle applicazioni, mancante",
   "SelectColor": "Seleziona il colore dell'icona nella barra delle applicazioni per {0}",
